@@ -61,10 +61,10 @@
 
         layer_4 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans     &kp R     &kp E   &kp W  &kp Q  &kp Q
-&trans  &trans  &trans  &trans  &trans  &trans    &trans     &kp F     &kp D   &kp S  &kp A  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans     &kp V     &kp C   &kp X  &kp Z  &trans
-                        &trans  &trans  &trans    &kp SPACE  &kp BSPC  &trans
+&trans  &kp P   &kp O   &kp I   &kp U     &kp Y        &kp T      &kp R     &kp E   &kp W  &kp Q  &kp Q
+&trans  &trans  &kp L   &kp K   &kp J     &kp H        &kp G      &kp F     &kp D   &kp S  &kp A  &trans
+&trans  &trans  &trans  &trans  &kp M     &kp N        &kp B      &kp V     &kp C   &kp X  &kp Z  &trans
+                        &trans  &kp BSPC  &kp SPACE    &kp SPACE  &kp BSPC  &trans
             >;
         };
 
